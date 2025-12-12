@@ -1,0 +1,42 @@
+2025-12-08T12:23:33.890Z [info] ::1 - - [08/Dec/2025:12:23:33 +0000] "POST /api/auth/register HTTP/1.1" 500 43 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:24:26.435Z [info] New user/counsellor registered: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-08T12:24:26.441Z [info] ::1 - - [08/Dec/2025:12:24:26 +0000] "POST /api/auth/register HTTP/1.1" 201 425 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:25:01.810Z [info] New admin registered: admin@example.com {"userId":"6936c39d451bfaa2f7fd9c91"}
+2025-12-08T12:25:01.812Z [info] ::1 - - [08/Dec/2025:12:25:01 +0000] "POST /api/auth/register HTTP/1.1" 201 426 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:25:11.524Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-08T12:25:11.526Z [info] ::1 - - [08/Dec/2025:12:25:11 +0000] "POST /api/auth/login HTTP/1.1" 200 425 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:25:27.497Z [info] Admin logged in: admin@example.com {"userId":"6936c39d451bfaa2f7fd9c91"}
+2025-12-08T12:25:27.498Z [info] ::1 - - [08/Dec/2025:12:25:27 +0000] "POST /api/auth/admin-login HTTP/1.1" 200 426 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:25:40.355Z [info] ::1 - - [08/Dec/2025:12:25:40 +0000] "GET /api/admin/users?page=1&limit=50&role=user&name=student HTTP/1.1" 401 43 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:26:00.760Z [info] Listed users by admin admin@example.com {"adminId":"6936c39d451bfaa2f7fd9c91","filters":{"role":"user","name":{"$regex":"student","$options":"i"}},"page":"1","limit":"50"}
+2025-12-08T12:26:00.761Z [info] ::1 - - [08/Dec/2025:12:26:00 +0000] "GET /api/admin/users?page=1&limit=50&role=user&name=student HTTP/1.1" 200 222 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:26:24.658Z [info] Admin admin@example.com exported users CSV {"adminId":"6936c39d451bfaa2f7fd9c91","filters":{"role":"user"},"count":1}
+2025-12-08T12:26:24.659Z [info] ::1 - - [08/Dec/2025:12:26:24 +0000] "GET /api/admin/users/export?role=user HTTP/1.1" 200 142 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:36:59.916Z [info] ::1 - - [08/Dec/2025:12:36:59 +0000] "POST /api/assessments HTTP/1.1" 404 155 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:37:39.926Z [info] ::1 - - [08/Dec/2025:12:37:39 +0000] "POST /api/admin/assessments HTTP/1.1" 400 42 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:38:02.168Z [info] ::1 - - [08/Dec/2025:12:38:02 +0000] "POST /api/admin/assessments HTTP/1.1" 400 42 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:38:33.263Z [info] ::1 - - [08/Dec/2025:12:38:33 +0000] "POST /api/assessments HTTP/1.1" 404 155 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:38:39.792Z [info] ::1 - - [08/Dec/2025:12:38:39 +0000] "POST /api/admin/assessments HTTP/1.1" 400 42 "-" "PostmanRuntime/7.49.1"
+2025-12-08T12:42:37.307Z [info] Assessment created {"admin":"admin@example.com","assessmentId":"6936c7bd18c34fb0f7501649"}
+2025-12-08T12:42:37.309Z [info] ::1 - - [08/Dec/2025:12:42:37 +0000] "POST /api/admin/assessments HTTP/1.1" 201 265 "-" "PostmanRuntime/7.49.1"
+2025-12-08T13:07:39.619Z [info] Assessment created {"admin":"admin@example.com","assessmentId":"6936cd9b18c34fb0f750164c"}
+2025-12-08T13:07:39.621Z [info] ::1 - - [08/Dec/2025:13:07:39 +0000] "POST /api/admin/assessments HTTP/1.1" 201 265 "-" "PostmanRuntime/7.49.1"
+2025-12-08T13:08:42.356Z [info] ::1 - - [08/Dec/2025:13:08:42 +0000] "POST /api/admin/questions HTTP/1.1" 404 159 "-" "PostmanRuntime/7.49.1"
+2025-12-08T13:11:23.279Z [info] ::1 - - [08/Dec/2025:13:11:23 +0000] "POST /api/admin/6936cd9b18c34fb0f750164c/questions HTTP/1.1" 404 184 "-" "PostmanRuntime/7.49.1"
+2025-12-08T13:11:26.617Z [info] ::1 - - [08/Dec/2025:13:11:26 +0000] "POST /api/admin/assessments/6936cd9b18c34fb0f750164c/questions HTTP/1.1" 400 45 "-" "PostmanRuntime/7.49.1"
+2025-12-08T13:14:01.473Z [info] Question added {"questionId":"6936cf190f4ddc61c70b7222","admin":"admin@example.com"}
+2025-12-08T13:19:31.116Z [info] Career created: Software Engineering {"admin":"admin@example.com","careerId":"6936d0634dc5cf5b7a3178fe"}
+2025-12-08T13:19:52.095Z [info] Question added {"questionId":"6936d0784dc5cf5b7a317901","admin":"admin@example.com"}
+2025-12-08T13:21:56.189Z [info] Listed careers {"admin":"admin@example.com","filters":{"$or":[{"name":{"$regex":"software","$options":"i"}},{"description":{"$regex":"software","$options":"i"}}]},"page":1,"limit":20}
+2025-12-08T13:38:41.984Z [info] Assessment created {"admin":"admin@example.com","assessmentId":"6936d4e14dc5cf5b7a317918"}
+2025-12-09T10:13:11.784Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:23:57.478Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:26:00.014Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:29:55.049Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:30:23.827Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:31:13.531Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:31:31.792Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-09T10:39:36.663Z [info] New user/counsellor registered: entireo123@gmail.com {"userId":"6937fc688b069f5a07b3f263","role":"user"}
+2025-12-09T10:47:15.157Z [info] New user/counsellor registered: serssfe23o@gmail.com {"userId":"6937fe338b069f5a07b3f266","role":"user"}
+2025-12-09T10:49:32.035Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
+2025-12-10T09:33:11.173Z [info] User logged in: stud@example.com {"userId":"6936c37a451bfaa2f7fd9c8e","role":"user"}
