@@ -13,18 +13,23 @@ class QuestionService {
     return await Question.create(payload);
   }
 
-  async list({ page = 1, limit = 20, assessmentId }) {
-    const filter = { isActive: true };
-    if (assessmentId) filter.assessmentId = assessmentId;
+  async list({ page = 1, limit = 20, search = "" }) {
 
-    const data = await Question.find(filter)
+  const query = { isActive: true };
+
+    if (search) {
+      query.name = { $regex: search, $options: "i" };
+    }
+
+    const data = await Question.find(query)
       .skip((page - 1) * limit)
       .limit(limit)
-      .sort({ createdAt: 1 });
+      .sort({ createdAt: -1 });
 
-    const total = await Question.countDocuments(filter);
+    const total = await Question.countDocuments(query);
 
     return { data, total, page, limit };
+
   }
 
   async getById(id) {

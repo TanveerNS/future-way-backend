@@ -5,7 +5,7 @@ const { validate } = require("../middleware/validate");
 const { createQuestionSchema } = require("../validation/question");
 
 router.post("/", questionController.createQuestion);
-router.post("/order", questionController.listQuestions);
+router.get("/", questionController.listQuestions);
 router.get("/:id", questionController.getQuestion);
 router.put("/:id", questionController.updateQuestion);
 router.delete("/:id", questionController.deleteQuestion);
